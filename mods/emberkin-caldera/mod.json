@@ -1,0 +1,205 @@
+{
+  "format": "hayya-mod",
+  "version": "1.0.1",
+  "author": "Hayya",
+  "description": "Obsidian salamanders with violet crystals cross quiet lava channels between basalt islands and ember-lit charred rims.",
+  "assets": {
+    "terrain": {
+      "filler": "assets/terrain/basalt.png",
+      "border": "assets/terrain/rim.png",
+      "playground": {
+        "image": "assets/terrain/lava-tiles.png",
+        "columns": 2,
+        "rows": 2,
+        "weights": [
+          0.6,
+          0.25,
+          0.1,
+          0.05
+        ]
+      }
+    },
+    "cells": [
+      {
+        "level": 1,
+        "image": "assets/cells/level-01-sheet.png",
+        "mask": "assets/cells/level-01-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 3,
+        "chase_line": 1,
+        "chase_frames": 4,
+        "attack_line": 2,
+        "attack_frames": 4,
+        "factionBaseHue": 280
+      },
+      {
+        "level": 2,
+        "image": "assets/cells/level-02-sheet.png",
+        "mask": "assets/cells/level-02-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 3,
+        "chase_line": 1,
+        "chase_frames": 4,
+        "attack_line": 2,
+        "attack_frames": 4,
+        "factionBaseHue": 280
+      },
+      {
+        "level": 3,
+        "image": "assets/cells/level-03-sheet.png",
+        "mask": "assets/cells/level-03-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 3,
+        "chase_line": 1,
+        "chase_frames": 4,
+        "attack_line": 2,
+        "attack_frames": 4,
+        "factionBaseHue": 280
+      },
+      {
+        "level": 4,
+        "image": "assets/cells/level-04-sheet.png",
+        "mask": "assets/cells/level-04-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 3,
+        "chase_line": 1,
+        "chase_frames": 4,
+        "attack_line": 2,
+        "attack_frames": 4,
+        "factionBaseHue": 280
+      },
+      {
+        "level": 5,
+        "image": "assets/cells/level-05-sheet.png",
+        "mask": "assets/cells/level-05-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 3,
+        "chase_line": 1,
+        "chase_frames": 4,
+        "attack_line": 2,
+        "attack_frames": 4,
+        "factionBaseHue": 280
+      },
+      {
+        "level": 6,
+        "image": "assets/cells/level-06-sheet.png",
+        "mask": "assets/cells/level-06-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 3,
+        "chase_line": 1,
+        "chase_frames": 4,
+        "attack_line": 2,
+        "attack_frames": 4,
+        "factionBaseHue": 280
+      },
+      {
+        "level": 7,
+        "image": "assets/cells/level-07-sheet.png",
+        "mask": "assets/cells/level-07-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 3,
+        "chase_line": 1,
+        "chase_frames": 4,
+        "attack_line": 2,
+        "attack_frames": 4,
+        "factionBaseHue": 280
+      },
+      {
+        "level": 8,
+        "image": "assets/cells/level-08-sheet.png",
+        "mask": "assets/cells/level-08-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 3,
+        "chase_line": 1,
+        "chase_frames": 4,
+        "attack_line": 2,
+        "attack_frames": 4,
+        "factionBaseHue": 280
+      },
+      {
+        "level": 9,
+        "image": "assets/cells/level-09-sheet.png",
+        "mask": "assets/cells/level-09-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 3,
+        "chase_line": 1,
+        "chase_frames": 4,
+        "attack_line": 2,
+        "attack_frames": 4,
+        "factionBaseHue": 280
+      },
+      {
+        "level": 10,
+        "image": "assets/cells/level-10-sheet.png",
+        "mask": "assets/cells/level-10-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 3,
+        "chase_line": 1,
+        "chase_frames": 4,
+        "attack_line": 2,
+        "attack_frames": 4,
+        "factionBaseHue": 280
+      }
+    ],
+    "birth": {
+      "image": "assets/effects/birth.png",
+      "frames": 4,
+      "columns": 4,
+      "rows": 1
+    },
+    "death": {
+      "image": "assets/effects/death.png",
+      "frames": 4,
+      "columns": 4,
+      "rows": 1
+    }
+  },
+  "options": {
+    "tileSize": 512,
+    "borderWidth": 34,
+    "orientation": "full",
+    "spriteFit": "cover",
+    "spriteAnchor": "front",
+    "tailProfile": "trail",
+    "tailDirection": "left-right",
+    "factionBaseHue": 280,
+    "explosion": true,
+    "birthEcho": false
+  },
+  "settings": {
+    "colorMode": "dark",
+    "backgroundColor": "#1b0c08",
+    "lightBackgroundColor": "#331911",
+    "baseRadius": 24,
+    "radiusGrowth": 1.1,
+    "cellOpacity": 1,
+    "tailOpacity": 0,
+    "glowRadius": 0,
+    "glowIntensity": 0,
+    "gridOpacity": 0,
+    "vignette": 0.1,
+    "islandOpacity": 1,
+    "showCellBlobs": false,
+    "showBirthEchoes": false,
+    "walkableInnerShadow": 0.1,
+    "terrainInnerShadow": 0.16,
+    "sceneGradient": 0.06,
+    "sceneGradientLightColor": "#ffb369",
+    "sceneGradientDarkColor": "#140b0a",
+    "birthAnimationDuration": 0.8,
+    "deathAnimationDuration": 0.7
+  },
+  "formatVersion": 3,
+  "id": "emberkin-caldera",
+  "name": "Emberkin Caldera"
+}

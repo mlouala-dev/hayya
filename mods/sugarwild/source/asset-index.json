@@ -1,0 +1,108 @@
+{
+  "creatures": [
+    {
+      "level": 1,
+      "name": "Mallowdrop",
+      "path": "level-01-sheet.png",
+      "columns": 4,
+      "rows": 2
+    },
+    {
+      "level": 2,
+      "name": "Jellybud",
+      "path": "level-02-sheet.png",
+      "columns": 4,
+      "rows": 2
+    },
+    {
+      "level": 3,
+      "name": "Waferpip",
+      "path": "level-03-sheet.png",
+      "columns": 4,
+      "rows": 2
+    },
+    {
+      "level": 4,
+      "name": "Licorice Scout",
+      "path": "level-04-sheet.png",
+      "columns": 4,
+      "rows": 2
+    },
+    {
+      "level": 5,
+      "name": "Shellbun",
+      "path": "level-05-sheet.png",
+      "columns": 4,
+      "rows": 2
+    },
+    {
+      "level": 6,
+      "name": "Sugarbell",
+      "path": "level-06-sheet.png",
+      "columns": 4,
+      "rows": 2
+    },
+    {
+      "level": 7,
+      "name": "Licorice Loper",
+      "path": "level-07-sheet.png",
+      "columns": 4,
+      "rows": 2
+    },
+    {
+      "level": 8,
+      "name": "Waferdrake",
+      "path": "level-08-sheet.png",
+      "columns": 4,
+      "rows": 2
+    },
+    {
+      "level": 9,
+      "name": "Sugar Regent",
+      "path": "level-09-sheet.png",
+      "columns": 4,
+      "rows": 2
+    },
+    {
+      "level": 10,
+      "name": "Candy Sovereign",
+      "path": "level-10-sheet.png",
+      "columns": 4,
+      "rows": 2
+    }
+  ],
+  "terrain": {
+    "biscuit": {
+      "path": "biscuit.png"
+    },
+    "chocolate": {
+      "path": "chocolate.png"
+    },
+    "icing": {
+      "path": "icing-strip.png"
+    }
+  },
+  "effects": {
+    "birth": {
+      "path": "birth.png",
+      "frames": 4,
+      "columns": 4,
+      "rows": 1
+    },
+    "death": {
+      "path": "death.png",
+      "frames": 4,
+      "columns": 4,
+      "rows": 1
+    }
+  },
+  "mask": {
+    "baseHue": 330,
+    "innerHueDistance": 14,
+    "outerHueDistance": 28,
+    "saturationStart": 0.25,
+    "saturationFull": 0.55,
+    "valueStart": 0.1,
+    "valueFull": 0.24
+  }
+}

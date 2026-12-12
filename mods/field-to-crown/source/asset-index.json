@@ -1,0 +1,27 @@
+{
+  "level-1": "level-1.original.png",
+  "level-2": "level-2.original.png",
+  "level-3": "level-3.original.png",
+  "level-4": "level-4.original.png",
+  "level-5": "level-5.original.png",
+  "level-6": "level-6.original.png",
+  "level-7": "level-7.original.png",
+  "level-8": "level-8.original.png",
+  "level-9": "level-9.original.png",
+  "level-10": "level-10.original.png",
+  "grass": "grass.original.png",
+  "earth": "earth.original.png",
+  "border": "border.original.png",
+  "birth": {
+    "path": "birth.original.png",
+    "frames": 6,
+    "columns": 3,
+    "rows": 2
+  },
+  "death": {
+    "path": "death.original.png",
+    "frames": 6,
+    "columns": 3,
+    "rows": 2
+  }
+}

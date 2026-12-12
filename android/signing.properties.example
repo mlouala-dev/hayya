@@ -1,0 +1,5 @@
+# Store the filled-in copy and keystore outside the checkout. Use forward slashes in paths.
+storeFile=REPLACE_WITH_ABSOLUTE_KEYSTORE_PATH
+storePassword=REPLACE_LOCALLY
+keyAlias=hayya
+keyPassword=REPLACE_LOCALLY

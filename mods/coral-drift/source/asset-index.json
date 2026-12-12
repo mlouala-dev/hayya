@@ -1,0 +1,306 @@
+{
+  "sheetAssets": {
+    "fish": {
+      "path": "v3/fish-atlas-clean.png",
+      "columns": 3,
+      "rows": 10,
+      "frames": 3,
+      "factionBaseHues": [
+        285,
+        210,
+        335,
+        28,
+        175,
+        345,
+        45,
+        205,
+        225,
+        45
+      ],
+      "frameBounds": [
+        [
+          [
+            21,
+            15,
+            295,
+            152
+          ],
+          [
+            330,
+            16,
+            613,
+            152
+          ],
+          [
+            652,
+            15,
+            943,
+            152
+          ]
+        ],
+        [
+          [
+            26,
+            160,
+            294,
+            291
+          ],
+          [
+            337,
+            159,
+            613,
+            296
+          ],
+          [
+            671,
+            159,
+            941,
+            292
+          ]
+        ],
+        [
+          [
+            23,
+            301,
+            300,
+            437
+          ],
+          [
+            332,
+            301,
+            614,
+            440
+          ],
+          [
+            655,
+            303,
+            941,
+            441
+          ]
+        ],
+        [
+          [
+            30,
+            437,
+            296,
+            571
+          ],
+          [
+            340,
+            439,
+            613,
+            572
+          ],
+          [
+            669,
+            443,
+            939,
+            574
+          ]
+        ],
+        [
+          [
+            25,
+            580,
+            303,
+            730
+          ],
+          [
+            338,
+            583,
+            617,
+            733
+          ],
+          [
+            670,
+            585,
+            949,
+            739
+          ]
+        ],
+        [
+          [
+            23,
+            737,
+            303,
+            882
+          ],
+          [
+            332,
+            741,
+            619,
+            882
+          ],
+          [
+            655,
+            747,
+            948,
+            885
+          ]
+        ],
+        [
+          [
+            47,
+            887,
+            290,
+            1042
+          ],
+          [
+            364,
+            894,
+            609,
+            1047
+          ],
+          [
+            698,
+            896,
+            941,
+            1053
+          ]
+        ],
+        [
+          [
+            29,
+            1051,
+            310,
+            1221
+          ],
+          [
+            339,
+            1058,
+            625,
+            1225
+          ],
+          [
+            662,
+            1065,
+            948,
+            1232
+          ]
+        ],
+        [
+          [
+            26,
+            1232,
+            305,
+            1390
+          ],
+          [
+            341,
+            1233,
+            618,
+            1395
+          ],
+          [
+            674,
+            1240,
+            947,
+            1399
+          ]
+        ],
+        [
+          [
+            18,
+            1389,
+            299,
+            1576
+          ],
+          [
+            334,
+            1395,
+            618,
+            1584
+          ],
+          [
+            667,
+            1398,
+            944,
+            1588
+          ]
+        ]
+      ],
+      "antialiasPadding": 1
+    },
+    "water": {
+      "path": "v3/water-atlas-refined.png",
+      "columns": 2,
+      "rows": 2,
+      "weights": [
+        0.35,
+        0.3,
+        0.2,
+        0.15
+      ]
+    },
+    "coral": {
+      "path": "v3/coral-atlas-refined.png",
+      "columns": 2,
+      "rows": 2,
+      "weights": [
+        0.3,
+        0.25,
+        0.25,
+        0.2
+      ]
+    },
+    "border": {
+      "path": "v3/border-strip.png",
+      "enabled": false
+    }
+  },
+  "level-1": {
+    "path": "level-1.original.png",
+    "splitFraction": 0.34
+  },
+  "level-2": {
+    "path": "level-2.original.png",
+    "splitFraction": 0.34
+  },
+  "level-3": {
+    "path": "level-3.original.png",
+    "splitFraction": 0.34
+  },
+  "level-4": {
+    "path": "level-4.original.png",
+    "splitFraction": 0.34
+  },
+  "level-5": {
+    "path": "level-5.original.png",
+    "splitFraction": 0.34
+  },
+  "level-6": {
+    "path": "level-6.original.png",
+    "splitFraction": 0.34
+  },
+  "level-7": {
+    "path": "level-7.original.png",
+    "splitFraction": 0.34
+  },
+  "level-8": {
+    "path": "level-8.original.png",
+    "splitFraction": 0.34
+  },
+  "level-9": {
+    "path": "level-9.original.png",
+    "splitFraction": 0.34
+  },
+  "level-10": {
+    "path": "level-10.original.png",
+    "splitFraction": 0.34
+  },
+  "water": "water.original.png",
+  "coral": "coral.original.png",
+  "border": "border.original.png",
+  "birth": {
+    "path": "birth.original.png",
+    "frames": 6,
+    "columns": 3,
+    "rows": 2
+  },
+  "death": {
+    "path": "death.original.png",
+    "frames": 6,
+    "columns": 3,
+    "rows": 2
+  }
+}

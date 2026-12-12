@@ -1,0 +1,76 @@
+apply plugin: 'com.android.application'
+
+def signing = new Properties()
+def signingPath = System.getenv('HAYYA_SIGNING_PROPERTIES')
+if (signingPath) {
+    def source = file(signingPath)
+    if (!source.exists()) throw new GradleException('Signing properties file does not exist.')
+    source.withInputStream { signing.load(it) }
+}
+def signingValue = { String property, String variable ->
+    System.getenv(variable) ?: signing.getProperty(property)
+}
+def storePath = signingValue('storeFile', 'HAYYA_ANDROID_KEYSTORE_PATH')
+def storeSecret = signingValue('storePassword', 'HAYYA_ANDROID_KEYSTORE_PASSWORD')
+def aliasName = signingValue('keyAlias', 'HAYYA_ANDROID_KEYSTORE_ALIAS')
+def keySecret = signingValue('keyPassword', 'HAYYA_ANDROID_KEY_PASSWORD')
+def hasSigning = [storePath, storeSecret, aliasName, keySecret].every { it }
+def wantsRelease = gradle.startParameter.taskNames.any { it.toLowerCase().contains('release') }
+if (wantsRelease && !hasSigning) {
+    throw new GradleException('Release signing is required: set HAYYA_SIGNING_PROPERTIES or HAYYA_ANDROID_KEYSTORE_* and HAYYA_ANDROID_KEY_PASSWORD.')
+}
+
+android {
+    namespace 'com.hayya.app'
+    compileSdk 36
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'com.hayya.app'
+        minSdk 24
+        targetSdk 36
+        versionCode = (System.getenv('HAYYA_ANDROID_VERSION_CODE') ?: '1').toInteger()
+        versionName = System.getenv('HAYYA_ANDROID_VERSION_NAME') ?: '0.1.0'
+    }
+    signingConfigs {
+        release {
+            if (hasSigning) {
+                storeFile file(storePath)
+                storePassword storeSecret
+                keyAlias aliasName
+                keyPassword keySecret
+            }
+        }
+    }
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled false
+            shrinkResources false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets.main.assets.srcDir(layout.buildDirectory.dir('generated/hayyaAssets'))
+    buildFeatures { buildConfig true }
+    lint { abortOnError true; checkReleaseBuilds true }
+}
+
+def syncWebAssets = tasks.register('syncWebAssets', Sync) {
+    from '../../web'
+    into layout.buildDirectory.dir('generated/hayyaAssets/web')
+    includeEmptyDirs = false
+    // Sync removes previously generated mod files as well as excluding new
+    // content. Match every mod archive, including future/nested uppercase names.
+    exclude { details ->
+        details.relativePath.segments.any { it.equalsIgnoreCase('mods') } ||
+            details.name.toLowerCase(Locale.ROOT).endsWith('.hymod') ||
+            details.name.toLowerCase(Locale.ROOT).endsWith('.map') ||
+            details.name.equalsIgnoreCase('.DS_Store')
+    }
+    doFirst {
+        if (!file('../../web/index.html').exists()) throw new GradleException('Missing web/index.html.')
+    }
+}
+tasks.named('preBuild').configure { dependsOn syncWebAssets }

@@ -1,0 +1,98 @@
+{
+  "format": "hayya-mod",
+  "formatVersion": 1,
+  "id": "field-to-crown",
+  "version": "1.0.0",
+  "name": "From Field to Crown",
+  "author": "Hayya",
+  "description": "Ten colorful fantasy ranks, from a peasant to a champion, roaming grasslands between earthy mountain shores.",
+  "assets": {
+    "terrain": {
+      "filler": "assets/terrain/earth.png",
+      "border": "assets/terrain/border.png",
+      "playground": "assets/terrain/grass.png"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "image": "assets/cells/level-01.png"
+      },
+      {
+        "level": 2,
+        "image": "assets/cells/level-02.png"
+      },
+      {
+        "level": 3,
+        "image": "assets/cells/level-03.png"
+      },
+      {
+        "level": 4,
+        "image": "assets/cells/level-04.png"
+      },
+      {
+        "level": 5,
+        "image": "assets/cells/level-05.png"
+      },
+      {
+        "level": 6,
+        "image": "assets/cells/level-06.png"
+      },
+      {
+        "level": 7,
+        "image": "assets/cells/level-07.png"
+      },
+      {
+        "level": 8,
+        "image": "assets/cells/level-08.png"
+      },
+      {
+        "level": 9,
+        "image": "assets/cells/level-09.png"
+      },
+      {
+        "level": 10,
+        "image": "assets/cells/level-10.png"
+      }
+    ],
+    "birth": {
+      "image": "assets/effects/birth.png",
+      "frames": 6,
+      "columns": 6,
+      "rows": 1
+    },
+    "death": {
+      "image": "assets/effects/death.png",
+      "frames": 6,
+      "columns": 6,
+      "rows": 1
+    }
+  },
+  "options": {
+    "tileSize": 128,
+    "borderWidth": 20,
+    "tailDirection": "left-right",
+    "orientation": "left-right",
+    "explosion": true,
+    "birthEcho": false,
+    "factionBaseHue": 210
+  },
+  "settings": {
+    "colorMode": "dark",
+    "initialCells": 2,
+    "baseRadius": 14,
+    "radiusGrowth": 1.12,
+    "tailLength": 0,
+    "tailPerMeal": 0,
+    "maxTailLength": 0,
+    "glowRadius": 0,
+    "glowIntensity": 0,
+    "gridOpacity": 0,
+    "vignette": 0.12,
+    "islandOpacity": 1,
+    "showCellBlobs": false,
+    "showBirthEchoes": false,
+    "birthChance": 0.5,
+    "birthAnimationDuration": 0.8,
+    "deathAnimationDuration": 0.65
+  }
+}

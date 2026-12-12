@@ -1,0 +1,123 @@
+{
+  "format": "hayya-mod",
+  "formatVersion": 2,
+  "id": "coral-drift",
+  "version": "1.0.0",
+  "name": "Coral Drift",
+  "author": "Hayya",
+  "description": "An aquarium of jewel-colored reef fish, swimming through beautiful blue water between living coral shores.",
+  "assets": {
+    "terrain": {
+      "filler": "assets/terrain/coral.png",
+      "border": "assets/terrain/border.png",
+      "playground": "assets/terrain/water.png"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "image": "assets/cells/level-01.png",
+        "tail": "assets/tails/level-01.png",
+        "factionBaseHue": 275
+      },
+      {
+        "level": 2,
+        "image": "assets/cells/level-02.png",
+        "tail": "assets/tails/level-02.png",
+        "factionBaseHue": 220
+      },
+      {
+        "level": 3,
+        "image": "assets/cells/level-03.png",
+        "tail": "assets/tails/level-03.png",
+        "factionBaseHue": 335
+      },
+      {
+        "level": 4,
+        "image": "assets/cells/level-04.png",
+        "tail": "assets/tails/level-04.png",
+        "factionBaseHue": 28
+      },
+      {
+        "level": 5,
+        "image": "assets/cells/level-05.png",
+        "tail": "assets/tails/level-05.png",
+        "factionBaseHue": 170
+      },
+      {
+        "level": 6,
+        "image": "assets/cells/level-06.png",
+        "tail": "assets/tails/level-06.png",
+        "factionBaseHue": 350
+      },
+      {
+        "level": 7,
+        "image": "assets/cells/level-07.png",
+        "tail": "assets/tails/level-07.png",
+        "factionBaseHue": 45
+      },
+      {
+        "level": 8,
+        "image": "assets/cells/level-08.png",
+        "tail": "assets/tails/level-08.png",
+        "factionBaseHue": 205
+      },
+      {
+        "level": 9,
+        "image": "assets/cells/level-09.png",
+        "tail": "assets/tails/level-09.png",
+        "factionBaseHue": 230
+      },
+      {
+        "level": 10,
+        "image": "assets/cells/level-10.png",
+        "tail": "assets/tails/level-10.png",
+        "factionBaseHue": 48
+      }
+    ],
+    "birth": {
+      "image": "assets/effects/birth.png",
+      "frames": 6,
+      "columns": 6,
+      "rows": 1
+    },
+    "death": {
+      "image": "assets/effects/death.png",
+      "frames": 6,
+      "columns": 6,
+      "rows": 1
+    }
+  },
+  "options": {
+    "tileSize": 128,
+    "borderWidth": 20,
+    "tailDirection": "left-right",
+    "tailProfile": "anatomical",
+    "orientation": "full",
+    "explosion": true,
+    "birthEcho": false,
+    "factionBaseHue": 210
+  },
+  "settings": {
+    "colorMode": "dark",
+    "backgroundColor": "#083951",
+    "initialCells": 2,
+    "baseRadius": 16,
+    "radiusGrowth": 1.12,
+    "cellOpacity": 1,
+    "tailOpacity": 1,
+    "tailLength": 18,
+    "tailPerMeal": 0,
+    "maxTailLength": 18,
+    "tailWidth": 0.55,
+    "glowRadius": 0,
+    "glowIntensity": 0,
+    "gridOpacity": 0,
+    "vignette": 0.12,
+    "islandOpacity": 1,
+    "showCellBlobs": false,
+    "showBirthEchoes": false,
+    "birthChance": 0.5,
+    "birthAnimationDuration": 0.8,
+    "deathAnimationDuration": 0.65
+  }
+}

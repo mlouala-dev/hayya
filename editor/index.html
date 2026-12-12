@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Hayya · Mod editor</title>
+  <link rel="icon" href="/web/assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/editor/styles.css">
+  <link rel="stylesheet" href="/editor/preview.css">
+  <script type="module" src="/editor/app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="library" aria-label="Mod library">
+      <a class="brand" href="/" aria-label="Hayya mod editor"><img src="/web/assets/logo.svg" alt=""><span>HAYYA<small>MOD EDITOR</small></span></a>
+      <div class="library-heading"><h1>Your mods</h1><button id="refresh-library" class="icon-button" title="Refresh folder" aria-label="Refresh mod folder">↻</button></div>
+      <button id="change-folder" class="folder-button"><span class="folder-symbol">▱</span><span><strong>Mods folder</strong><small id="root-path">Connecting…</small></span><span>⌄</span></button>
+      <div class="library-actions"><button id="new-mod" class="button primary">＋ New mod</button><button id="import-mod" class="button">Open .hymod</button></div>
+      <label class="search-box"><span>⌕</span><input id="library-search" type="search" placeholder="Find a mod…" aria-label="Search mods"></label>
+      <div id="mod-list" class="mod-list" role="list"><p class="empty-message">Reading your mods folder…</p></div>
+      <div class="library-footer"><span class="local-dot"></span><span>Local workspace<small>Changes stay in your draft until saved.</small></span></div>
+    </aside>
+    <main class="workspace">
+      <header class="workspace-header">
+        <div class="document-title"><p class="eyebrow">HAYYA / GRAPHICAL MODS</p><div class="title-line"><h2 id="document-name">Mod editor</h2><span id="document-status" class="status-pill">Starting</span></div><p id="document-location">Create a world, then see it come to life.</p></div>
+        <div class="document-actions">
+          <div class="history-actions"><button id="undo" class="icon-button" title="Undo" aria-label="Undo" disabled>↶</button><button id="redo" class="icon-button" title="Redo" aria-label="Redo" disabled>↷</button></div>
+          <details class="overflow-menu"><summary class="icon-button" aria-label="More project actions" title="More actions">•••</summary><div class="menu-items"><button id="save-as">Save a copy…</button><button id="reload-mod">Reload from disk</button><button id="trash-mod" class="danger-text">Move mod to trash…</button></div></details>
+          <button id="save-mod" class="button" disabled>Save folder</button>
+          <button id="export-mod" class="button primary" disabled><span>↗</span> Export .hymod</button>
+        </div>
+      </header>
+      <div class="workbench">
+        <section class="editor-column" aria-label="Mod settings">
+          <nav id="editor-tabs" class="editor-tabs" role="tablist" aria-label="Editor sections">
+            <button role="tab" data-tab="details" id="tab-details" aria-selected="true">Details</button>
+            <button role="tab" data-tab="creatures" id="tab-creatures" aria-selected="false">Creatures</button>
+            <button role="tab" data-tab="landscape" id="tab-landscape" aria-selected="false">Landscape</button>
+            <button role="tab" data-tab="effects" id="tab-effects" aria-selected="false">Life effects</button>
+            <button role="tab" data-tab="defaults" id="tab-defaults" aria-selected="false">Defaults</button>
+            <button role="tab" data-tab="resources" id="tab-resources" aria-selected="false">Resources</button>
+            <button role="tab" data-tab="manifest" id="tab-manifest" aria-selected="false">Manifest</button>
+          </nav>
+          <div id="validation-banner" class="validation-banner" role="status" aria-live="polite"><span class="status-dot"></span><span>Preparing your workspace…</span></div>
+          <form id="editor-content" class="editor-content" novalidate aria-labelledby="tab-details"><div class="empty-state"><span class="empty-orbit">◌</span><h3>A home for your worlds</h3><p>Select a mod from the library, open a .hymod file, or start with a new design.</p></div></form>
+        </section>
+        <aside class="preview-column" aria-label="Live mod preview"><div id="preview-host"></div><div class="preview-note"><strong>Your draft, live.</strong><p>Preview changes are independent of Hayya’s main scene. Export packages the artwork used by this mod.</p></div></aside>
+      </div>
+    </main>
+  </div>
+  <dialog id="dialog" class="editor-dialog"><form id="dialog-form" method="dialog"><header><div><p id="dialog-eyebrow" class="eyebrow">WORKSPACE</p><h2 id="dialog-title"></h2></div><button type="button" id="close-dialog" class="icon-button" aria-label="Close dialog">×</button></header><div id="dialog-body"></div><footer id="dialog-footer"></footer></form></dialog>
+  <dialog id="resource-dialog" class="editor-dialog resource-dialog"><header><div><p class="eyebrow">RESOURCE LIBRARY</p><h2 id="resource-dialog-title">Choose an image</h2></div><button id="close-resource-dialog" class="icon-button" aria-label="Close resource chooser">×</button></header><div class="resource-picker-toolbar"><input id="resource-search" type="search" placeholder="Search by file name…" aria-label="Search image resources"><button id="resource-picker-upload" class="button primary">＋ Add image</button></div><div id="resource-picker-list" class="resource-picker-list"></div><footer><p>PNG, JPEG, WebP, GIF or BMP. Select a file to use it.</p><button id="cancel-resource-dialog" class="button">Cancel</button></footer></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="drop-overlay" class="drop-overlay" hidden><div><span>＋</span><h2>Drop artwork or a .hymod</h2><p>Files are added to your draft.</p></div></div>
+  <input id="archive-input" type="file" accept=".hymod" hidden>
+  <input id="resource-input" type="file" accept=".png,.jpg,.jpeg,.webp,.gif,.bmp,.md,.txt,.json,.svg" multiple hidden>
+  <input id="picker-input" type="file" accept=".png,.jpg,.jpeg,.webp,.gif,.bmp" hidden>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "hayya",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An offline contemplative life screensaver for Windows and Android",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs --debug",
+    "start": "node scripts/dev-server.mjs",
+    "editor": "node scripts/mod-editor-server.mjs --open",
+    "check:editor": "node scripts/check-mod-editor.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check web/app.js && node --check web/renderer.js && node --check web/quality.js && node --check web/playback.js && node --check web/benchmark.js && node --check web/sim.js && node --check web/environment.js && node --check web/terrain-effects.js && node --check web/history.js && node --check web/settings.js && node --check web/settings-preview.js && node --check web/factions.js && node --check web/theme.js && node --check web/mods.js && node --check web/mod-ui.js && node --check web/mod-renderer.js && node --check editor/app.js && node --check editor/model.js && node --check editor/preview.js && node --check scripts/mod-editor-server.mjs && node --test tests/*.test.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "benchmark:physics": "node scripts/benchmark-physics.mjs",
+    "benchmark:shoreline": "node scripts/benchmark-shoreline.mjs",
+    "benchmark:contacts": "node scripts/benchmark-contacts.mjs",
+    "preview:terrain": "node scripts/preview-terrain.mjs",
+    "branding": "python scripts/generate-branding.py",
+    "mods:build": "node scripts/build-example-mod.mjs && node scripts/build-reef-mod.mjs",
+    "mods:field": "node scripts/build-example-mod.mjs",
+    "mods:reef": "node scripts/build-reef-mod.mjs",
+    "mods:pack": "node scripts/pack-mod.mjs"
+  }
+}

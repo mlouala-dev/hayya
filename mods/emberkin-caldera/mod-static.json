@@ -1,0 +1,125 @@
+{
+  "format": "hayya-mod",
+  "version": "1.0.1",
+  "author": "Hayya",
+  "description": "Obsidian salamanders with violet crystals cross quiet lava channels between basalt islands and ember-lit charred rims. Fixed-sprite fallback for format-2 loaders.",
+  "assets": {
+    "terrain": {
+      "filler": "assets/terrain/basalt.png",
+      "border": "assets/terrain/rim.png",
+      "playground": "assets/static/lava.png"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "image": "assets/static/level-01.png",
+        "mask": "assets/static/level-01-mask.png",
+        "factionBaseHue": 280
+      },
+      {
+        "level": 2,
+        "image": "assets/static/level-02.png",
+        "mask": "assets/static/level-02-mask.png",
+        "factionBaseHue": 280
+      },
+      {
+        "level": 3,
+        "image": "assets/static/level-03.png",
+        "mask": "assets/static/level-03-mask.png",
+        "factionBaseHue": 280
+      },
+      {
+        "level": 4,
+        "image": "assets/static/level-04.png",
+        "mask": "assets/static/level-04-mask.png",
+        "factionBaseHue": 280
+      },
+      {
+        "level": 5,
+        "image": "assets/static/level-05.png",
+        "mask": "assets/static/level-05-mask.png",
+        "factionBaseHue": 280
+      },
+      {
+        "level": 6,
+        "image": "assets/static/level-06.png",
+        "mask": "assets/static/level-06-mask.png",
+        "factionBaseHue": 280
+      },
+      {
+        "level": 7,
+        "image": "assets/static/level-07.png",
+        "mask": "assets/static/level-07-mask.png",
+        "factionBaseHue": 280
+      },
+      {
+        "level": 8,
+        "image": "assets/static/level-08.png",
+        "mask": "assets/static/level-08-mask.png",
+        "factionBaseHue": 280
+      },
+      {
+        "level": 9,
+        "image": "assets/static/level-09.png",
+        "mask": "assets/static/level-09-mask.png",
+        "factionBaseHue": 280
+      },
+      {
+        "level": 10,
+        "image": "assets/static/level-10.png",
+        "mask": "assets/static/level-10-mask.png",
+        "factionBaseHue": 280
+      }
+    ],
+    "birth": {
+      "image": "assets/effects/birth.png",
+      "frames": 4,
+      "columns": 4,
+      "rows": 1
+    },
+    "death": {
+      "image": "assets/effects/death.png",
+      "frames": 4,
+      "columns": 4,
+      "rows": 1
+    }
+  },
+  "options": {
+    "tileSize": 512,
+    "borderWidth": 14,
+    "orientation": "full",
+    "spriteFit": "cover",
+    "spriteAnchor": "front",
+    "tailProfile": "trail",
+    "tailDirection": "left-right",
+    "factionBaseHue": 280,
+    "explosion": true,
+    "birthEcho": false
+  },
+  "settings": {
+    "colorMode": "dark",
+    "backgroundColor": "#1b0c08",
+    "lightBackgroundColor": "#331911",
+    "baseRadius": 24,
+    "radiusGrowth": 1.1,
+    "cellOpacity": 1,
+    "tailOpacity": 0,
+    "glowRadius": 0,
+    "glowIntensity": 0,
+    "gridOpacity": 0,
+    "vignette": 0.1,
+    "islandOpacity": 1,
+    "showCellBlobs": false,
+    "showBirthEchoes": false,
+    "walkableInnerShadow": 0.1,
+    "terrainInnerShadow": 0.16,
+    "sceneGradient": 0.06,
+    "sceneGradientLightColor": "#ffb369",
+    "sceneGradientDarkColor": "#140b0a",
+    "birthAnimationDuration": 0.8,
+    "deathAnimationDuration": 0.7
+  },
+  "formatVersion": 2,
+  "id": "emberkin-caldera-static",
+  "name": "Emberkin Caldera · static"
+}

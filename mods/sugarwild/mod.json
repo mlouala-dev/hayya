@@ -1,0 +1,175 @@
+{
+  "format": "hayya-mod",
+  "version": "1.0.1",
+  "author": "Hayya",
+  "description": "Jelly-hearted candy creatures explore a quiet biscuit field between chocolate islands edged with ivory icing.",
+  "assets": {
+    "terrain": {
+      "filler": "assets/terrain/chocolate.png",
+      "border": "assets/terrain/icing.png",
+      "playground": "assets/terrain/biscuit.png"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "image": "assets/cells/level-01-sheet.png",
+        "mask": "assets/cells/level-01-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 2,
+        "flee_line": 1,
+        "flee_frames": 4,
+        "factionBaseHue": 330
+      },
+      {
+        "level": 2,
+        "image": "assets/cells/level-02-sheet.png",
+        "mask": "assets/cells/level-02-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 2,
+        "flee_line": 1,
+        "flee_frames": 4,
+        "factionBaseHue": 330
+      },
+      {
+        "level": 3,
+        "image": "assets/cells/level-03-sheet.png",
+        "mask": "assets/cells/level-03-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 2,
+        "flee_line": 1,
+        "flee_frames": 4,
+        "factionBaseHue": 330
+      },
+      {
+        "level": 4,
+        "image": "assets/cells/level-04-sheet.png",
+        "mask": "assets/cells/level-04-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 2,
+        "flee_line": 1,
+        "flee_frames": 4,
+        "factionBaseHue": 330
+      },
+      {
+        "level": 5,
+        "image": "assets/cells/level-05-sheet.png",
+        "mask": "assets/cells/level-05-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 2,
+        "flee_line": 1,
+        "flee_frames": 4,
+        "factionBaseHue": 330
+      },
+      {
+        "level": 6,
+        "image": "assets/cells/level-06-sheet.png",
+        "mask": "assets/cells/level-06-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 2,
+        "flee_line": 1,
+        "flee_frames": 4,
+        "factionBaseHue": 330
+      },
+      {
+        "level": 7,
+        "image": "assets/cells/level-07-sheet.png",
+        "mask": "assets/cells/level-07-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 2,
+        "flee_line": 1,
+        "flee_frames": 4,
+        "factionBaseHue": 330
+      },
+      {
+        "level": 8,
+        "image": "assets/cells/level-08-sheet.png",
+        "mask": "assets/cells/level-08-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 2,
+        "flee_line": 1,
+        "flee_frames": 4,
+        "factionBaseHue": 330
+      },
+      {
+        "level": 9,
+        "image": "assets/cells/level-09-sheet.png",
+        "mask": "assets/cells/level-09-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 2,
+        "flee_line": 1,
+        "flee_frames": 4,
+        "factionBaseHue": 330
+      },
+      {
+        "level": 10,
+        "image": "assets/cells/level-10-sheet.png",
+        "mask": "assets/cells/level-10-mask.png",
+        "frames": 4,
+        "columns": 4,
+        "rows": 2,
+        "flee_line": 1,
+        "flee_frames": 4,
+        "factionBaseHue": 330
+      }
+    ],
+    "birth": {
+      "image": "assets/effects/birth.png",
+      "frames": 4,
+      "columns": 4,
+      "rows": 1
+    },
+    "death": {
+      "image": "assets/effects/death.png",
+      "frames": 4,
+      "columns": 4,
+      "rows": 1
+    }
+  },
+  "options": {
+    "spriteFit": "cover",
+    "spriteAnchor": "front",
+    "tileSize": 512,
+    "borderWidth": 12,
+    "orientation": "left-right",
+    "tailProfile": "trail",
+    "tailDirection": "left-right",
+    "factionBaseHue": 330,
+    "explosion": true,
+    "birthEcho": false
+  },
+  "settings": {
+    "colorMode": "dark",
+    "backgroundColor": "#ead6ac",
+    "lightBackgroundColor": "#f3e2bc",
+    "baseRadius": 24,
+    "radiusGrowth": 1.1,
+    "cellOpacity": 1,
+    "tailOpacity": 0,
+    "glowRadius": 0,
+    "glowIntensity": 0,
+    "gridOpacity": 0,
+    "vignette": 0.06,
+    "islandOpacity": 1,
+    "showCellBlobs": false,
+    "showBirthEchoes": false,
+    "walkableInnerShadow": 0.08,
+    "terrainInnerShadow": 0.12,
+    "sceneGradient": 0.04,
+    "sceneGradientLightColor": "#fff5d8",
+    "sceneGradientDarkColor": "#4a2f27",
+    "birthAnimationDuration": 0.8,
+    "deathAnimationDuration": 0.7
+  },
+  "formatVersion": 3,
+  "id": "sugarwild",
+  "name": "Sugarwild"
+}

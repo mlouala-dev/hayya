@@ -1,0 +1,164 @@
+{
+  "format": "hayya-mod",
+  "formatVersion": 3,
+  "id": "coral-drift",
+  "version": "2.0.1",
+  "name": "Coral Drift",
+  "author": "Hayya",
+  "description": "Brilliant tropical reef fish swim through luminous blue water above colorful coral gardens.",
+  "assets": {
+    "terrain": {
+      "filler": {
+        "image": "assets/terrain/coral-tiles.png",
+        "columns": 2,
+        "rows": 2,
+        "weights": [
+          0.3,
+          0.25,
+          0.25,
+          0.2
+        ]
+      },
+      "playground": {
+        "image": "assets/terrain/water-tiles.png",
+        "columns": 2,
+        "rows": 2,
+        "weights": [
+          0.35,
+          0.3,
+          0.2,
+          0.15
+        ]
+      }
+    },
+    "cells": [
+      {
+        "level": 1,
+        "image": "assets/cells/level-01-swim.png",
+        "frames": 3,
+        "columns": 3,
+        "rows": 1,
+        "factionBaseHue": 285
+      },
+      {
+        "level": 2,
+        "image": "assets/cells/level-02-swim.png",
+        "frames": 3,
+        "columns": 3,
+        "rows": 1,
+        "factionBaseHue": 210
+      },
+      {
+        "level": 3,
+        "image": "assets/cells/level-03-swim.png",
+        "frames": 3,
+        "columns": 3,
+        "rows": 1,
+        "factionBaseHue": 335
+      },
+      {
+        "level": 4,
+        "image": "assets/cells/level-04-swim.png",
+        "frames": 3,
+        "columns": 3,
+        "rows": 1,
+        "factionBaseHue": 28
+      },
+      {
+        "level": 5,
+        "image": "assets/cells/level-05-swim.png",
+        "frames": 3,
+        "columns": 3,
+        "rows": 1,
+        "factionBaseHue": 175
+      },
+      {
+        "level": 6,
+        "image": "assets/cells/level-06-swim.png",
+        "frames": 3,
+        "columns": 3,
+        "rows": 1,
+        "factionBaseHue": 345
+      },
+      {
+        "level": 7,
+        "image": "assets/cells/level-07-swim.png",
+        "frames": 3,
+        "columns": 3,
+        "rows": 1,
+        "factionBaseHue": 45
+      },
+      {
+        "level": 8,
+        "image": "assets/cells/level-08-swim.png",
+        "frames": 3,
+        "columns": 3,
+        "rows": 1,
+        "factionBaseHue": 205
+      },
+      {
+        "level": 9,
+        "image": "assets/cells/level-09-swim.png",
+        "frames": 3,
+        "columns": 3,
+        "rows": 1,
+        "factionBaseHue": 225
+      },
+      {
+        "level": 10,
+        "image": "assets/cells/level-10-swim.png",
+        "frames": 3,
+        "columns": 3,
+        "rows": 1,
+        "factionBaseHue": 45
+      }
+    ],
+    "birth": {
+      "image": "assets/effects/birth.png",
+      "frames": 6,
+      "columns": 6,
+      "rows": 1
+    },
+    "death": {
+      "image": "assets/effects/death.png",
+      "frames": 6,
+      "columns": 6,
+      "rows": 1
+    }
+  },
+  "options": {
+    "tileSize": 512,
+    "borderWidth": 0,
+    "tailDirection": "left-right",
+    "tailProfile": "trail",
+    "orientation": "full",
+    "explosion": true,
+    "birthEcho": false,
+    "factionBaseHue": 210,
+    "spriteFit": "cover",
+    "spriteAnchor": "front"
+  },
+  "settings": {
+    "colorMode": "dark",
+    "backgroundColor": "#083951",
+    "initialCells": 2,
+    "baseRadius": 24,
+    "radiusGrowth": 1.12,
+    "cellOpacity": 1,
+    "tailOpacity": 1,
+    "tailLength": 18,
+    "tailPerMeal": 0,
+    "maxTailLength": 18,
+    "tailWidth": 0.55,
+    "glowRadius": 0,
+    "glowIntensity": 0,
+    "gridOpacity": 0,
+    "vignette": 0.12,
+    "islandOpacity": 1,
+    "showCellBlobs": false,
+    "showBirthEchoes": false,
+    "birthChance": 0.5,
+    "birthAnimationDuration": 0.8,
+    "deathAnimationDuration": 0.65
+  }
+}
