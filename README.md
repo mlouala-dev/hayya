@@ -20,20 +20,15 @@ Open **Settings** to change the theme, pace, population, or terrain. Turn on **F
 
 ## Previews
 
-| Built-in world | Coral Drift |
-| --- | --- |
-| ![Glowing cells swimming through the built-in Hayya world](docs/previews/hayya-motion.gif) | ![Animated reef fish swimming in the Coral Drift design](docs/previews/coral-drift-motion.gif) |
+The three animated scenes use Hayya’s built-in theme, with 64 starting cells and a base cell radius of 4 px.
 
-<table>
-  <tr>
-    <td><img src="docs/previews/hayya-mobile-factions.png" width="200" alt="Hayya faction mode on a portrait mobile viewport"></td>
-    <td><img src="docs/previews/coral-drift-desktop.png" width="550" alt="The Coral Drift design on a desktop viewport"></td>
-  </tr>
-  <tr>
-    <td>Mobile faction mode</td>
-    <td>Coral Drift on desktop</td>
-  </tr>
-</table>
+| Dark · One island | Dark · Three islands |
+| --- | --- |
+| ![Glowing cells gather in loose clusters around one island](docs/previews/hayya-motion-1.gif) | ![Glowing cells follow the shoreline around three islands](docs/previews/hayya-motion-2.gif) |
+| **Light** | **Coral Drift** |
+| ![Violet cell trails in a light world with three islands](docs/previews/hayya-motion-3.gif) | ![Tropical fish swimming through the Coral Drift reef](docs/previews/coral-drift-desktop.png) |
+
+[View mobile faction mode](docs/previews/hayya-mobile-factions.png).
 
 ## Build the native apps
 
